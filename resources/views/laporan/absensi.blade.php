@@ -17,9 +17,9 @@
         ? $now->year . '/' . ($now->year + 1)
         : ($now->year - 1) . '/' . $now->year;
 
-    // Data Kepala Sekolah (sesuaikan dengan data resmi sekolah)
-    $namaKepsek = 'NAMA KEPALA SEKOLAH, S.Pd.';
-    $nipKepsek  = '19700101 199501 2 001';
+    // Data Kepala Sekolah 
+    $namaKepsek = 'Satria Liza, S.Pd.';
+    $nipKepsek  = '197202082006042011';
 
     // Deteksi kelas terpilih & wali kelas untuk cetak rekap
     $kelasTerpilih = $kelasId ? $kelas->firstWhere('id', $kelasId) : ($isGuru ? $kelas->first() : null);
